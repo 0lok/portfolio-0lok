@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI 엔지니어 · 서비스 기획자 이유민의 포트폴리오 — 프로젝트와 기술 스택">
+  <meta name="robots" content="noindex, nofollow">
+  <title>이유민 | Portfolio</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- L6: CSS / JS 외부 파일 분리 -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <!-- A1: 시맨틱 태그 / L4: sticky 헤더 -->
+  <header class="header">
+    <div class="header__inner container">
+      <a class="header__logo" href="#top" aria-label="맨 위로 이동">YM<span class="header__logo-dot">.</span></a>
+
+      <nav class="header__nav" id="site-nav" aria-label="주요 메뉴">
+        <!-- L1: Flexbox 메뉴 정렬 -->
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#about">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="#projects">Projects</a></li>
+          <li class="nav__item"><a class="nav__link" href="#skills">Skills</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <!-- U3: 다크모드 토글 -->
+        <button class="icon-btn header__theme-btn" type="button" aria-pressed="false" aria-label="다크 모드 전환">
+          <span class="icon-btn__icon" aria-hidden="true">◐</span>
+        </button>
+        <!-- U3: 모바일 메뉴 토글 -->
+        <button class="icon-btn header__menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
+          <span class="header__menu-bar" aria-hidden="true"></span>
+          <span class="header__menu-bar" aria-hidden="true"></span>
+          <span class="header__menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / About -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="hero__inner container" id="top">
+        <p class="hero__label">PORTFOLIO — 2026</p>
+        <!-- A2: h1은 페이지에 한 번만 -->
+        <h1 class="hero__title" id="hero-title">이유민</h1>
+
+        <!-- U5/U6: 3초마다 바뀌는 문구 + 정지 버튼 -->
+        <p class="hero__lead">
+          <span class="hero__word">컴퓨터비전 파이프라인을 설계하는</span><br>
+          AI 엔지니어 · 서비스 기획자입니다.
+        </p>
+
+        <!-- U4: 로드 후 setTimeout으로 나타나는 문구 -->
+        <p class="hero__greeting">방문해 주셔서 감사합니다. 아래로 내려 작업물을 확인해 보세요 ↓</p>
+
+        <div class="hero__controls">
+          <button class="btn btn--ghost hero__pause-btn" type="button" aria-pressed="false">
+            <span class="hero__pause-icon" aria-hidden="true">❚❚</span>
+            <span class="hero__pause-text">문구 일시정지</span>
+          </button>
+          <a class="btn btn--primary" href="#projects">프로젝트 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects: fetch로 JSON 데이터 출력 -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__index" aria-hidden="true">01</span>
+          <h2 class="section__title" id="projects-title">Projects</h2>
+          <p class="section__desc">AI 모델링부터 서비스 기획까지, 직접 참여한 프로젝트입니다.</p>
+        </div>
+
+        <!-- D5: 로딩/오류 안내 메시지 -->
+        <p class="projects__status" role="status">프로젝트를 불러오는 중입니다…</p>
+
+        <!-- L2/L3: Grid 3단 → 2단 → 1단 -->
+        <div class="projects__grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__index" aria-hidden="true">02</span>
+          <h2 class="section__title" id="skills-title">Skills</h2>
+          <p class="section__desc">주로 사용하는 기술과 도구입니다.</p>
+        </div>
+
+        <div class="skills__groups">
+          <div class="skills__group">
+            <h3 class="skills__group-title">AI · Data</h3>
+            <ul class="skills__list">
+              <li class="badge">Python</li>
+              <li class="badge">YOLOv11</li>
+              <li class="badge">Object Detection</li>
+              <li class="badge">Segmentation</li>
+              <li class="badge">CNN</li>
+              <li class="badge">Annotation</li>
+              <li class="badge">ADsP</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3 class="skills__group-title">Planning</h3>
+            <ul class="skills__list">
+              <li class="badge">서비스 기획</li>
+              <li class="badge">요구사항 관리</li>
+              <li class="badge">기능명세서</li>
+              <li class="badge">문제 정의</li>
+              <li class="badge">사업계획 · IR</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3 class="skills__group-title">Web · Tools</h3>
+            <ul class="skills__list">
+              <li class="badge">HTML</li>
+              <li class="badge">CSS</li>
+              <li class="badge">JavaScript</li>
+              <li class="badge">GitHub</li>
+              <li class="badge">Notion</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <p class="footer__copy">© <span class="footer__year">2026</span> 이유민. All rights reserved.</p>
+      <a class="footer__link" href="#top">맨 위로 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
